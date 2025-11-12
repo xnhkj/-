@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>小男孩视频网：用户列表</title>
+    <style>
+        body {
+            color: white;
+            background-image: url('bk.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+        }
+        
+        h1 {
+            text-align: center;
+        }
+        
+        /* 顶栏样式 */
+        .top-nav {
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 20px;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            padding: 8px 16px;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-links a:hover {
+            text-decoration: none;
+            background-color: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+        }
+        
+        .site-title {
+            font-size: 20px;
+            font-weight: bold;
+        }
+        
+        /* 毛玻璃内容区域样式 */
+        .glass-container {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 1200px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        /* 用户列表容器样式 */
+        .user-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            padding: 20px;
+            justify-content: center;
+        }
+        
+        .user-item {
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        
+        .user-item a {
+            text-decoration: none;
+            color: white;
+        }
+        
+        .user-item img {
+            border-radius: 10px;
+            transition: all 0.3s ease;
+            width: 100%;
+            max-width: 150px;
+        }
+        
+        .user-item:hover img {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .user-name {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        
+        /* 返回按钮样式 */
+        .back-button {
+            text-align: center;
+            margin-top: 30px;
+        }
+        
+        .back-button img {
+            border-radius: 10px;
+            transition: all 0.3s ease;
+            max-width: 200px;
+        }
+        
+        .back-button img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <!-- 顶栏部分开始 -->
+    <div class="top-nav">
+        <div class="nav-links">
+            <a href="..\小男孩视频网.html">首页</a>
+            <a href="..\分类\科技区.html">科技区</a>
+            <a href="..\分类\生活区.html">生活区</a>
+            <a href="..\分类\音乐.html">音乐</a>
+            <a href="..\分类\游戏区.html">游戏区</a>
+            <a href="..\关于/关于.html">关于</a>
+        </div>
+        <div class="site-title">小男孩视频网</div>
+    </div>
+    <!-- 顶栏部分结束 -->
+
+<div class="glass-container">
+    <h1>用户列表</h1>
+    <p>所有用户：</p>
+    
+    <div class="user-container">
+        <!-- 刘钊闻 -->
+        <div class="user-item">
+            <a href="..\用户\刘钊闻主页.html" target="_blank">
+                <img src="..\图标\lzwspace.bmp" alt="刘钊闻">
+                <div class="user-name">刘钊闻</div>
+            </a>
+        </div>
+        
+        <!-- 张睿轩 -->
+        <div class="user-item">
+            <a href="..\用户\张睿轩主页.html" target="_blank">
+                <img src="..\图标\zrxspace.bmp" alt="张睿轩">
+                <div class="user-name">张睿轩</div>
+            </a>
+        </div>
+        
+        <!-- 张梓轩 -->
+        <div class="user-item">
+            <a href="..\用户\张梓轩主页.html" target="_blank">
+                <img src="..\图标\zzxspace.bmp" alt="张梓轩">
+                <div class="user-name">张梓轩</div>
+            </a>
+        </div>
+    </div>
+    
+    
+    <p style="text-align: center; margin-top: 20px;">by 小男孩工作室 刘钊闻</p>
+    <p style="text-align: center;">©版权所有 小男孩工作室 2025</p>
+</div>
+
+</body>
+</html>

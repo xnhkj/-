@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>张梓轩主页</title>
+    <style>
+        body {
+            color: white;
+        }
+    </style>
+</head>
+    <style>
+        body {
+            background-image: url('bk.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+        }
+    </style>
+<body>
+<h1>张梓轩主页</h1>
+<p>永久VIP</p>
+<p></p>
+<p>UID:3</p>
+<p>官方认证:创始人的好友/亲戚</p>
+<p>投稿视频：</p>
+<p>啥都木有</p>
+<p>
+<p>©版权所有 小男孩科技有限公司 2025
+
+</body>
+</html>

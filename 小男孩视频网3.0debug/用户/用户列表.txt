@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>小男孩视频网：用户列表</title>
+    <style>
+        body {
+            color: white;
+        }
+    </style>
+</head>
+    <style>
+        body {
+            background-image: url('bk.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+        }
+    </style>
+<body>
+<style>
+    h1 {
+        text-align: center; /* 水平居中 */
+    }
+</style>
+
+<h1>用户列表</h1>
+<p>所有用户：</p>
+    <a href="/storage/emulated/0/Android/data/com.xnhspw/files/kQKU7/\用户\刘钊闻主页.html" target="_blank">
+        <img src="/storage/emulated/0/Android/data/com.xnhspw/files/kQKU7/\图标\lzwspace.bmp" alt="我の火把" style="width: 100%; max-width: 200px; margin-top: 20px;">
+    </a>
+    <a href="/storage/emulated/0/Android/data/com.xnhspw/files/kQKU7/\用户\张睿轩主页.html" target="_blank">
+        <img src="/storage/emulated/0/Android/data/com.xnhspw/files/kQKU7/\图标\zrxspace.bmp" alt="我の火把" style="width: 100%; max-width: 200px; margin-top: 20px;">
+    </a>
+    <a href="/storage/emulated/0/Android/data/com.xnhspw/files/kQKU7/\用户\张梓轩主页.html" target="_blank">
+        <img src="/storage/emulated/0/Android/data/com.xnhspw/files/kQKU7/\图标\zzxspace.bmp" alt="我の火把" style="width: 100%; max-width: 200px; margin-top: 20px;">
+    </a>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+    <a href="/storage/emulated/0/Android/data/com.xnhspw/files/kQKU7/\小男孩视频网.html" target="_blank">
+        <img src="/storage/emulated/0/Android/data/com.xnhspw/files/kQKU7/\图标\go_back.bmp" alt="下载" style="width: 100%; max-width: 200px; margin-top: 20px;">
+    </a>
+<p>by 小男孩工作室 刘钊闻
+<p>©版权所有 小男孩工作室 2025
+
+</body>
+</html>
